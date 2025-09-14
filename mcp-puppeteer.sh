@@ -5,4 +5,4 @@
 
 docker run --rm -i \
   --name puppeteer-mcp-instance \
-  puppeteer-mcp
+  puppetteer-mcp_puppeteer-mcp
