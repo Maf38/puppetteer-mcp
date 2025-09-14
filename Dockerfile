@@ -15,4 +15,4 @@ RUN npm install -g @modelcontextprotocol/server-puppeteer
 WORKDIR /app
 
 # Lancer le serveur MCP en mode stdio
-CMD ["npx", "@modelcontextprotocol/server-puppeteer", "--launch-options", "{\"headless\":true,\"product\":\"firefox\",\"args\":[\"--no-sandbox\",\"--disable-setuid-sandbox\",\"--disable-dev-shm-usage\",\"--disable-gpu\",\"--no-first-run\",\"--disable-extensions\"]}"]
+CMD ["npx", "@modelcontextprotocol/server-puppeteer", "--launch-options", "{\"headless\":true,\"executablePath\":\"/usr/bin/google-chrome-stable\",\"args\":[\"--no-sandbox\",\"--disable-setuid-sandbox\",\"--disable-dev-shm-usage\",\"--disable-gpu\",\"--no-first-run\",\"--disable-extensions\"]}"]
